@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Caution Tape — Ecommerce Mistakes to Avoid</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hazard-strip" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo">
+      <span class="logo-mark">⚠</span>
+      <span class="logo-text">Caution Tape</span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#posts">Posts</a>
+      <a href="#topics">Topics</a>
+      <a href="#subscribe">Subscribe</a>
+      <a href="#footer">About</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Ecommerce mistakes to avoid</p>
+        <h1>Most stores don't<br>fail from one big<br>mistake. They fail<br>from twelve small ones.</h1>
+        <p class="hero-sub">A checkout field too many, a free shipping threshold too low, a return policy nobody can find — none of it looks fatal alone. We catalog the ones that quietly cost stores the most.</p>
+        <div class="hero-actions">
+          <a href="#posts" class="btn btn-primary">Read the posts</a>
+          <a href="#subscribe" class="btn btn-ghost">Get the audit checklist</a>
+        </div>
+      </div>
+
+      <div class="warn-card">
+        <svg class="warn-icon" viewBox="0 0 100 90" aria-hidden="true">
+          <polygon points="50,6 96,84 4,84" class="warn-triangle"></polygon>
+          <rect x="46" y="34" width="8" height="26" class="warn-mark"></rect>
+          <rect x="46" y="66" width="8" height="8" class="warn-mark"></rect>
+        </svg>
+        <div class="warn-stat">
+          <span class="warn-number">40+</span>
+          <span class="warn-label">common mistakes cataloged and fixed</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="hazard-strip" aria-hidden="true"></div>
+
+  <section class="filter-bar" id="topics">
+    <div class="wrap">
+      <p class="filter-label">Filter by category</p>
+      <div class="filters" id="filters">
+        <button class="filter-chip is-active" data-filter="all">All Posts</button>
+        <button class="filter-chip" data-filter="checkout">Checkout</button>
+        <button class="filter-chip" data-filter="marketing">Marketing</button>
+        <button class="filter-chip" data-filter="operations">Operations</button>
+        <button class="filter-chip" data-filter="trust">Trust</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="posts" id="posts">
+    <div class="wrap">
+      <div class="posts-grid" id="postsGrid">
+
+        <article class="post-card" data-category="checkout">
+          <div class="post-tag tag-checkout">⚠ Checkout</div>
+          <h3>Setting Your Free Shipping Threshold Too Low</h3>
+          <p>A threshold set to match your average order value doesn't lift anything — it just gives away margin on orders that were happening anyway.</p>
+          <div class="post-meta"><span>6 min read</span></div>
+        </article>
+
+        <article class="post-card" data-category="checkout">
+          <div class="post-tag tag-checkout">⚠ Checkout</div>
+          <h3>Too Many Fields: The Checkout Nobody Finishes</h3>
+          <p>Every extra field is a chance to lose someone. Here's the actual list of fields you need versus the ones you're asking for out of habit.</p>
+          <div class="post-meta"><span>5 min read</span></div>
+        </article>
+
+        <article class="post-card" data-category="marketing">
+          <div class="post-tag tag-marketing">⚠ Marketing</div>
+          <h3>Launching Without an Abandoned Cart Flow</h3>
+          <p>This is the single highest-ROI email most new stores skip. Here's the minimum sequence to have running before you spend a dollar on ads.</p>
+          <div class="post-meta"><span>6 min read</span></div>
+        </article>
+
+        <article class="post-card" data-category="operations">
+          <div class="post-tag tag-operations">⚠ Operations</div>
+          <h3>Ignoring Mobile Page Speed Until It's Too Late</h3>
+          <p>Most stores check speed on a fast office WiFi connection, not on the 4G signal their actual mobile shoppers are stuck with.</p>
+          <div class="post-meta"><span>7 min read</span></div>
+        </article>
+
+        <article class="post-card" data-category="trust">
+          <div class="post-tag tag-trust">⚠ Trust</div>
+          <h3>A Return Policy Nobody Can Find Before They Buy</h3>
+          <p>Burying your return policy doesn't reduce returns — it just makes hesitant shoppers leave before they ever place an order.</p>
+          <div class="post-meta"><span>5 min read</span></div>
+        </article>
+
+        <article class="post-card" data-category="marketing">
+          <div class="post-tag tag-marketing">⚠ Marketing</div>
+          <h3>No Post-Purchase Email Sequence at All</h3>
+          <p>The moment right after checkout is the easiest trust-building window you'll ever get with a customer, and most stores leave it silent.</p>
+          <div class="post-meta"><span>6 min read</span></div>
+        </article>
+
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No posts filed under that category yet — check back soon.</p>
+    </div>
+  </section>
+
+  <section class="subscribe" id="subscribe">
+    <div class="wrap subscribe-form">
+      <div class="form-head">
+        <span class="form-title">The Store Audit Checklist</span>
+        <span class="form-sub">A 20-point checklist covering the mistakes we see most often, sent when you subscribe.</span>
+      </div>
+      <form id="newsletterForm" novalidate>
+        <label for="emailInput">Your email</label>
+        <div class="form-row">
+          <input type="email" id="emailInput" name="email" placeholder="you@yourbrand.com" required>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </div>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap footer-inner">
+    <div class="logo footer-logo">
+      <span class="logo-mark">⚠</span>
+      <span class="logo-text">Caution Tape</span>
+    </div>
+    <p class="footer-note">Written from real store audits, not a generic "top 10 mistakes" listicle.</p>
+    <p class="footer-copy">© 2026 Caution Tape. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
